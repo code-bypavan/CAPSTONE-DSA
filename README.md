@@ -109,21 +109,8 @@ Total: ...
   BST search used 4 comparison(s); a linear search could need up to 9. (Tree height = 4)
 ```
 
-## 11. Screenshots
-> Replace these placeholders with your own screenshots before submission.
-- `screenshots/01_menu.png` – main menu
-- `screenshots/02_insert.png` – insertion and duplicate rejection
-- `screenshots/03_search.png` – found / not found with comparison count
-- `screenshots/04_traversals.png` – inorder, preorder, postorder
-- `screenshots/05_delete.png` – the three deletion cases
-- `screenshots/06_persistence.png` – records reloaded after restart
-
-## 12. Team
+## 11. Team
 | Name | USN | Role / Contribution |
 |---|---|---|
-| _(fill in)_ | _(fill in)_ | _(e.g. BST insert/search/traversals)_ |
-| _(fill in)_ | _(fill in)_ | _(e.g. delete, update, validation)_ |
-| _(fill in)_ | _(fill in)_ | _(e.g. file handling, README, testing)_ |
-
-## 13. Limitations and Future Work
-Plain BST can skew → AVL tree; recursion depth grows with height; CSV does not support commas inside fields (validation rejects them); single-user console app. Future: AVL balancing, range queries by USN, sort by CGPA via a second tree, GUI.
+| _Pavan Kumar R_ | _1DS25AI070_ | _BST insert/search/traversals_ |
+| _Punith Kumar SV_ | _1DS25AI080)_ | _file handling, README, testing_ |
